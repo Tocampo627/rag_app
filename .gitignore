@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Local database storage
+chroma_db/
+.chroma_db/
+/.../
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private source documents
+data/
